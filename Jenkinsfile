@@ -17,9 +17,9 @@ pipeline {
 
         stage('Deploy to Tomcat') {
             steps {
-                sh 'sudo cp target/*.war /opt/tomcat/webapps/petclinic.war'
-                sh 'sudo systemctl restart tomcat'
-            }
+                sh 'sudo cp target/*.war /var/lib/tomcat9/webapps/petclinic.war'
+                sh 'sudo systemctl restart tomcat9'
+             }
         }
     }
 
